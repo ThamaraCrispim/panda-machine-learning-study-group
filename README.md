@@ -255,5 +255,3 @@ Cada semana aborda um conjunto de conceitos fundamentais, sempre com exercícios
 - Trabalho em grupo
 
 ---
-
-# 🚀 Estrutura do Repositório
