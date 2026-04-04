@@ -1,10 +1,4 @@
-# 🐼 Grupo de Estudos em Ciência de Dados - PANDA UFSCar
-
-Este grupo foi criado com o objetivo de desenvolver habilidades em **Ciência de Dados e Machine Learning**, com foco em prática, entendimento de conceitos e aplicação em projetos reais.
-
----
-
-# 📅 Cronograma de Estudos — Ciência de Dados e Machine Learning
+# 📅 Cronograma de Estudos — Machine Learning
 
 O cronograma do grupo foi estruturado em **17 semanas**, combinando teoria e prática utilizando Python, Pandas e conceitos de Machine Learning.
 
