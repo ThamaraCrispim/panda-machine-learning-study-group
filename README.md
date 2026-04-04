@@ -1,111 +1,265 @@
 # 🐼 Grupo de Estudos em Ciência de Dados - PANDA UFSCar
 
-Bem-vindo ao repositório do **Grupo de Processamento e Análise de Dados (PANDA)** da UFSCar!
-
-Este grupo tem como objetivo desenvolver habilidades em **Ciência de Dados, Machine Learning e Análise de Dados**, com uma abordagem prática, colaborativa e progressiva.
+Este grupo foi criado com o objetivo de desenvolver habilidades em **Ciência de Dados e Machine Learning**, com foco em prática, entendimento de conceitos e aplicação em projetos reais.
 
 ---
 
-## 🎯 Objetivo
+# 📅 Cronograma de Estudos — Ciência de Dados e Machine Learning
 
-Capacitar os participantes em:
+O cronograma do grupo foi estruturado em **17 semanas**, combinando teoria e prática utilizando Python, Pandas e conceitos de Machine Learning.
 
-- Python para análise de dados
-- Manipulação e tratamento de dados
-- Visualização de dados
-- Fundamentos de Machine Learning
-- Desenvolvimento de projetos práticos
+Cada semana aborda um conjunto de conceitos fundamentais, sempre com exercícios aplicados para fixação do conteúdo.
 
 ---
 
-## 📊 Níveis de Conhecimento
+## Semana 1 — Ambientação e Organização
 
-- **Nenhum** → Nunca teve contato  
-- **Básico** → Teve contato em disciplinas  
-- **Intermediário** → Já realizou projetos práticos  
-- **Avançado** → Fluente na área  
+### O que estudar:
 
----
+- O que é Ciência de Dados
+- Áreas de atuação (Análise, ML, Engenharia)
+- Configuração do ambiente
+- Introdução ao Google Colab
 
-## 📅 Cronograma de Estudos
+### Prática:
 
-| Semana | Tema |
-|--------|------|
-| 1 | Ambientação e organização |
-| 2 | Python para ML - Parte 1 |
-| 3 | Python para ML - Parte 2 |
-| 4 | Python para ML - Parte 3 |
-| 5 | Introdução ao Pandas |
-| 6 | Manipulação de Dados com Pandas |
-| 7 | Visualização de Dados |
-| 8 | O que é Machine Learning? |
-| 9 | Regressão Linear |
-| 10 | Regressão Logística |
-| 11 | Árvores de Decisão e Random Forest |
-| 12 | Pré-processamento de Dados |
-| 13 | Validação e Otimização |
-| 14 | Projeto Guiado - Parte 1 |
-| 15 | Projeto Guiado - Parte 2 |
-| 16 | Preparação para Apresentação |
-| 17 | Ensaio Final e Entrega |
+- Criar conta no Google Colab
+- Testar execução de código em Python
+- Explorar um dataset simples
+- Entender estrutura de notebook
 
 ---
 
-## 📚 Materiais de Estudo
+## Semana 2 — Python para Machine Learning (Parte 1)
 
-### 📖 Livros
+### O que estudar:
 
-- *Hands-On Machine Learning* — Aurélien Géron  
-- *Introdução à Ciência de Dados* — Rafael Santos  
-- *Python para Zumbis* — Fernando Masanori  
-- *Dive into Deep Learning*  
-- *Deep Learning Book*  
+- Variáveis
+- Tipos de dados
+- Listas
+- Condicionais (if/else)
 
----
+### Prática:
 
-### 🎓 Cursos
-
-- Data Science Academy — Aprenda Sem Limites  
-
----
-
-### 🎥 YouTube
-
-- Data Science Academy  
-- Hashtag Programação  
+- Criar listas com dados simulados
+- Filtrar informações com condições
+- Resolver exercícios básicos em Python
 
 ---
 
-### 💻 Plataformas
+## Semana 3 — Python para Machine Learning (Parte 2)
 
-- Kaggle  
-- Google Colab  
+### O que estudar:
 
----
+- Laços de repetição (for, while)
+- Funções
+- Manipulação de listas
 
-### 📄 Documentações
+### Prática:
 
-- Python (PT-BR)  
-- Scikit-learn  
-
----
-
-## 🧠 Dinâmica do Grupo
-
-### 📍 Encontros
-
-- **Dia:** Terça-feira  
-- **Horário:** 19h às 21h  
-- **Formato:** Remoto  
+- Criar funções simples
+- Iterar sobre dados
+- Resolver problemas práticos
 
 ---
 
-### ✅ Regras
+## Semana 4 — Python para Machine Learning (Parte 3)
 
-- Presença obrigatória (com justificativa em caso de ausência)  
-- Participação ativa nas atividades  
-- Contribuição no GitHub  
+### O que estudar:
+
+- Dicionários
+- Estruturas mais complexas
+- Boas práticas de código
+
+### Prática:
+
+- Criar estruturas de dados mais organizadas
+- Simular pequenos problemas reais
 
 ---
 
-## 🚀 Organização do Repositório
+## Semana 5 — Introdução ao Pandas
+
+### O que estudar:
+
+- O que é Pandas
+- DataFrame
+- Leitura de dados (CSV)
+
+### Prática:
+
+- Importar dataset no Colab
+- Visualizar dados com `.head()`
+- Entender colunas e tipos
+
+---
+
+## Semana 6 — Manipulação de Dados com Pandas
+
+### O que estudar:
+
+- Seleção de colunas
+- Filtros
+- Ordenação
+
+### Prática:
+
+- Filtrar dados específicos
+- Ordenar valores
+- Criar novas colunas
+
+---
+
+## Semana 7 — Visualização de Dados
+
+### O que estudar:
+
+- Gráficos básicos
+- Tipos de gráficos
+- Interpretação
+
+### Prática:
+
+- Criar gráficos simples
+- Analisar padrões
+- Interpretar resultados
+
+---
+
+## Semana 8 — O que é Machine Learning?
+
+### O que estudar:
+
+- Conceito de ML
+- Tipos de aprendizado
+- Problemas de classificação e regressão
+
+### Prática:
+
+- Identificar problemas reais de ML
+- Relacionar com dados do dataset
+
+---
+
+## Semana 9 — Regressão Linear
+
+### O que estudar:
+
+- Conceito de regressão
+- Relação entre variáveis
+
+### Prática:
+
+- Aplicar regressão linear
+- Interpretar resultados
+
+---
+
+## Semana 10 — Regressão Logística
+
+### O que estudar:
+
+- Classificação
+- Probabilidade
+
+### Prática:
+
+- Criar modelo de classificação simples
+- Analisar previsões
+
+---
+
+## Semana 11 — Árvores de Decisão e Random Forest
+
+### O que estudar:
+
+- Modelos baseados em árvore
+- Overfitting
+
+### Prática:
+
+- Criar modelo de árvore
+- Comparar resultados
+
+---
+
+## Semana 12 — Pré-processamento de Dados
+
+### O que estudar:
+
+- Tratamento de dados
+- Normalização
+- Encoding
+
+### Prática:
+
+- Limpar dados
+- Preparar dataset para modelagem
+
+---
+
+## Semana 13 — Validação e Otimização
+
+### O que estudar:
+
+- Train/Test split
+- Métricas
+- Ajuste de modelo
+
+### Prática:
+
+- Avaliar modelos
+- Comparar desempenho
+
+---
+
+## Semana 14 — Projeto Guiado (Parte 1)
+
+### Objetivo:
+
+- Entender o problema de negócio
+- Explorar os dados
+- Definir perguntas
+
+---
+
+## Semana 15 — Projeto Guiado (Parte 2)
+
+### Objetivo:
+
+- Aplicar os modelos
+- Gerar insights
+- Interpretar resultados
+
+---
+
+## Semana 16 — Preparação para Apresentação
+
+### Objetivo:
+
+- Organizar análises
+- Criar narrativa
+- Preparar apresentação
+
+---
+
+## Semana 17 — Ensaio Final e Entrega
+
+### Objetivo:
+
+- Ajustar apresentação
+- Treinar comunicação
+- Apresentar resultados
+
+---
+
+# 🧠 Metodologia
+
+- Aprendizado progressivo
+- Forte foco em prática
+- Aplicação em problemas reais
+- Trabalho em grupo
+
+---
+
+# 🚀 Estrutura do Repositório
